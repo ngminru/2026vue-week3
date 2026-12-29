@@ -1,0 +1,98 @@
+html,
+body {
+  height: 100%;
+  text-align: center;
+}
+
+login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.form-signin {
+  width: 100%;
+  max-width: 330px;
+  padding: 15px;
+  margin: auto;
+}
+
+
+/* == week1 設定 style.css == */
+
+img {
+  object-fit: contain;
+  max-width: 100%;
+}
+
+.primary-image {
+  height: 300px;
+}
+
+.images {
+  height: 150px;
+}
+
+/* 按鈕顏色 */
+/* 已上架：柔和薄荷綠底 + 深綠字 */
+.btn-status-on {
+  background-color: #d1fae5;
+  color: #065f46;
+  border: none;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.btn-status-on:hover {
+  background-color: #a7f3d0;
+  color: #064e3b;
+}
+
+/* 未上架：柔和淺灰底 + 鐵灰字 */
+.btn-status-off {
+  background-color: #f3f4f6;
+  color: #6b7280;
+  border: none;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.btn-status-off:hover {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+/* 查看細節：沉穩霧霾藍底 + 白字 */
+.btn-detail {
+  background-color: #3b82f6;
+  color: #ffffff;
+  border: none;
+  transition: all 0.2s ease;
+}
+.btn-detail:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+/* 莫蘭迪灰紫系 */
+.badge-category-purple {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  background-color: #ede9fe; /* 淺紫底 */
+  color: #5b21b6;            /* 深紫字 */
+  border: 1px solid #c4b5fd; /* 柔和紫邊框 */
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 0.4em 0.75em;
+  letter-spacing: 0.03em;
+}
+
+/* 卡片背景色 */
+.card-custom-gray {
+  background-color: #f3f4f6; /* 跟你的未上架按鈕底色同色系，很搭 */
+  border: 1px solid #e5e7eb; /* 順便把邊框調成一致的淺灰 */
+}
+
+/* == week1 end == */
